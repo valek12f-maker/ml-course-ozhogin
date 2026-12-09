@@ -12,3 +12,7 @@ venv/
 # OS
 .DS_Store
 Thumbs.db
+
+anaconda_projects/
+.ipynb_checkpoints/
+*.ipynb_checkpoints
