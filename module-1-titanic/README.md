@@ -64,4 +64,4 @@ module-1-titanic/
 ```bash
 pip install -r requirements.txt
 ```
-После этого открыть `Titanic.ipynb` и выполнить ячейки последовательно.
+После этого открыть `notebook.ipynb` и выполнить ячейки последовательно
