@@ -12,7 +12,7 @@
 2) Обработаны пропущенные значения
 3) Выполнен Feature Engineering
 4) Закодированы категориальные признаки
-5) Обучены модели **Logistic Regression**,  **Decision Tree**, **Random forest**, **XGBoost**, **LightGBM**.
+5) Обучены модели **Logistic Regression**,  **Decision Tree**
 6) Рассчитаны Accuracy, Precision, Recall, F1 и ROC-AUC
 7) Построены Confusion Matrix и ROC-кривые
 8) Выполнена интерпретация коэффициентов Logistic Regression и важности признаков Decision Tree
